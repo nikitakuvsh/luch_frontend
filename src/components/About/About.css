@@ -1,0 +1,213 @@
+.about {
+
+    width:min(90%,85rem);
+
+    margin:8rem auto;
+
+}
+
+
+.about__content {
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:5rem;
+
+}
+
+
+
+.about__text {
+
+    max-width:38rem;
+
+}
+
+
+
+.about__subtitle {
+
+    color:#888;
+
+    text-transform:uppercase;
+
+    letter-spacing:.2rem;
+
+    font-size:.85rem;
+
+    font-weight:700;
+
+    margin-bottom:1.5rem;
+
+}
+
+
+
+.about__title {
+
+    color:#111;
+
+    font-size:clamp(3rem,6vw,5.5rem);
+
+    line-height:.95;
+
+    letter-spacing:-.06em;
+
+    margin-bottom:2rem;
+
+}
+
+
+
+.about__description {
+
+    color:#555;
+
+    font-size:1.15rem;
+
+    line-height:1.8;
+
+    margin-bottom:1.2rem;
+
+}
+
+
+
+.about__button {
+
+    display:inline-flex;
+
+    margin-top:1.5rem;
+
+    padding:1rem 2rem;
+
+    border-radius:3rem;
+
+    background:#111;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+
+.about__button:hover {
+
+    transform:translateY(-.2rem);
+
+}
+
+
+
+.about__image-wrapper {
+
+    position:relative;
+
+}
+
+
+
+.about__image {
+
+    width:100%;
+
+    height:30rem;
+
+    object-fit:cover;
+
+    border-radius:2rem;
+
+}
+
+
+
+.about__badge {
+
+    position:absolute;
+
+    bottom:2rem;
+
+    left:-2rem;
+
+    background:white;
+
+    padding:1.2rem 2rem;
+
+    border-radius:1.5rem;
+
+    box-shadow:
+
+        0 1rem 3rem rgba(0,0,0,.12);
+
+    color:#555;
+
+}
+
+
+
+.about__badge span {
+
+    display:block;
+
+    color:#111;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+}
+
+
+
+@media(max-width:48rem){
+
+
+    .about {
+
+        margin:5rem auto;
+
+    }
+
+
+    .about__content {
+
+        grid-template-columns:1fr;
+
+        gap:3rem;
+
+    }
+
+
+    .about__title {
+
+        font-size:3rem;
+
+    }
+
+
+    .about__image {
+
+        height:30rem;
+
+    }
+
+
+    .about__badge {
+
+        left:1rem;
+
+        bottom:1rem;
+
+    }
+
+}
